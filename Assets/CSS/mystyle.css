@@ -2,4 +2,70 @@ h1{color:rosybrown}
 p{color:lightsalmon}
 #heading-one{color:blueviolet;}
 .text-color-yellow{color:yellow;;}
-h3{color:lightgreen}
+h3{
+    color:green;
+}
+h2{
+    color: brown;
+    background-color:bisque;
+}
+h4{
+    color:rgba
+}
+.primary-color{
+    color:rgb(255, 119, 56);
+}
+.primary-color-background{
+    background-color:rgb(230, 230, 230);
+}
+/*
+body{
+    background-image: url("../../Class-Exericses/bison.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+*/
+p{
+    font-size: 16px;
+    text-decoration: underline;
+    text-decoration-style: wavy;
+    text-transform: capitalize;
+    text-indent: 25%;
+    letter-spacing: 5%;
+    white-space: normal;
+    text-shadow: 2px 2px 5px rgb(28, 8, 43, 0.227);
+    font-family: "Times New Roman", Times, serif;
+}
+a{
+    text-align: right;
+}
+h1{
+    font-family:"momo signature";
+}
+/* notes */
+a{
+    color: rgb(238, 9, 162);
+    text-decoration: none;
+    background-color: rgb(169, 194, 110);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+    margin: 20px;
+}
+a:hover{
+    color: rgb(9, 127, 238);
+    text-decoration: none;
+    background-color: transparent;
+}
+@media (max-width: 576px) {
+body {
+background-color: lightblue;
+}
+}
+
+
+
+
+
